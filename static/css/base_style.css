@@ -692,3 +692,430 @@ footer
 {
     color: #2563eb;
 }
+
+#doctor-main-header
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 8px;
+}
+
+#doctor-intro h2
+{
+    font-size: 32px;
+    font-weight: bolder;
+}
+
+#new-appointment-container
+{
+    display: flex;
+    gap: 20px;
+}
+
+#new-appointment-button
+{
+    background-color: #2563eb;
+    color: white;
+    padding: 8px 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 12px;
+    box-shadow: 1px 1px 5px lightgrey;
+    outline: none;
+    border: none;
+}
+
+#appointments-container
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 80px;
+}
+
+#appointments-cards-container-left
+{
+    grid-column: span 2;
+    row-gap: 6px;
+}
+
+#appointment-card1
+{
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 1px 1px 5px lightgray;
+    margin-bottom: 30px;
+    overflow: hidden;
+}
+
+#appointment-card1-header
+{
+    padding: 20px;
+    border-width: 0px;
+    border-bottom: 1px;
+    border-color: lightgray;
+    border-style: solid;
+}
+
+#appointment-card1-header h3
+{
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#appointment-card1-header h3 i
+{
+    color: #2563eb;
+}
+
+#appointment-card1-header span
+{
+    font-size: 12px;
+    font-weight: bold;
+    color: gray;
+    text-transform: uppercase;
+}
+
+.appointment-row-container
+{
+    border-width: 0;
+    border-bottom: 1px;
+    border-style: solid;
+    border-color: lightgray;
+}
+
+.appointment-row
+{
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.appointment-row-patient-details
+{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.appointment-row-patient-details-patient-name
+{
+    font-weight: bold;
+}
+
+.appointment-row-patient-details-patient-name span
+{
+    font-size: 12px;
+    font-weight: normal;
+    color: gray;
+    margin-left: 2px;
+}
+
+.appointment-row-patient-details-patient-condition
+{
+    font-size: 12px;
+    color: #326ff3;
+    font-weight: 500;
+    font-style: italic;
+
+}
+
+.appointment-row-patient-details-appointment-time
+{
+    font-size: 12px;
+    color: lightslategray;
+    margin-top: 1px;
+}
+
+.appointment-action-buttons
+{
+    display: flex;
+    gap: 10px;
+}
+
+
+.name-initials
+{
+    background-color: rgb(209, 209, 248);
+    color: #2563eb;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    border-radius: 9999px;
+}
+
+.appointment-complete-button
+{
+    padding: 12px 6px;
+    font-size: 12px;
+    background-color: rgb(204, 230, 204);
+    color: green;
+    border-radius: 15px;
+    font-weight: bold;
+    border: none;
+}
+
+.appointment-edit-button
+{
+    padding: 12px 6px;
+    font-size: 12px;
+    background-color: rgb(204, 205, 230);
+    color: blue;
+    border-radius: 15px;
+    font-weight: bold;
+    border: none;
+}
+
+.appointment-cancel-button
+{
+    padding: 12px 6px;
+    font-size: 12px;
+    background-color: rgb(230, 204, 204);
+    color: red;
+    border-radius: 15px;
+    font-weight: bold;
+    border: none;
+}
+
+#medical-history-browser-container
+{
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 1px 1px 5px lightgrey;
+    border-width: 1px;
+    border-color: lightgray;
+    border-style: solid;
+    overflow: hidden;
+}
+
+#medical-history-browser-header
+{
+    padding: 20px;
+    border-width: 0;
+    border-bottom: 1px;
+    border-style: solid;
+    border-color: lightgrey;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#medical-history-browser-header h3
+{
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#medical-history-browser-header h3 i
+{
+    color: purple;
+}
+
+#patients-list-container
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 400px;
+}
+
+#patients-list
+{
+    background-color: white;
+    overflow-y: auto;
+    max-height: 400px;
+    border-width: 0;
+    border-right: 1px;
+    border-color: lightgrey;
+    border-style: solid;
+}
+
+#patient-search
+{
+    padding: 20px;
+    border-width: 0;
+    border-bottom: 1px;
+    border-color: lightgray;
+    border-style: solid;
+}
+
+#patient-search input
+{
+    width: 100%;
+    font-size: 12px;
+    padding: 5px;
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 25px;
+    outline: none;
+}
+
+#patients-list-items-container
+{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-right: 20px;
+}
+
+.patient-display-button
+{
+    background-color: white;
+    width: 100%;
+    text-align: left;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    border: none;
+    margin-bottom: 2px;
+
+}
+
+.patient-display-button .patient-display-name
+{
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.patient-display-button .patient-display-id
+{
+    font-size: 10px;
+    color: gray;
+}
+
+.patient-display-button.active
+{
+    border-width: 0;
+    border-left: 4px;
+    border-color: #2563eb;
+    border-style: solid;
+}
+
+#patient-medical-records-history
+{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 5px;
+}
+
+.records-container
+{
+    background-color: white;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.records-container.active
+{
+    background-color: rgb(239, 239, 239);
+}
+
+.records-header
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin-bottom: 5px;
+}
+
+.records-header h4
+{
+    font-weight: bold;
+    color: gray;
+    padding: 8px 5px;
+}
+
+.newest-badge
+{
+    font-size: 10px;
+    background-color: rgb(216, 216, 246);
+    color: #2563eb;
+    padding: 10px 5px;
+    border-radius: 9999px;
+    font-weight: bold;
+}
+
+.records-date-dept
+{
+    font-size: 12px;
+    color: lightslategray;
+    font-weight: 400;
+}
+
+.records-summary
+{
+    margin-top: 6px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 10px;
+    color: rgb(177, 176, 176);
+}
+
+.records-summary span i
+{
+    margin-right: 2px;
+}
+
+.records-container.active h4
+{
+    color: #2563eb;
+}
+
+#quickstats-container
+{
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 1px 1px 5px lightgrey;
+    height: fit-content;
+    padding: 20px;
+    line-height: 25px;
+}
+
+#quickstats-header
+{
+    font-weight: bold;
+    margin-bottom: 10px;
+    border-width: 0;
+    border-bottom: 1px;
+    border-color: lightgray;
+    border-style: solid;
+}
+
+.patient-stat
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.patient-stat .blue-number
+{
+    font-size: 12px;
+    font-weight: bold;
+    background-color: rgb(192, 192, 239);
+    color: #2563eb;
+    padding: 0.5px 10px;
+    border-radius: 15px;
+}
+
+.patient-stat .orange-number
+{
+    font-size: 12px;
+    font-weight: bold;
+    background-color: rgb(239, 206, 192);
+    color: rgb(255, 128, 0);
+    padding: 0.5px 10px;
+    border-radius: 15px;
+}

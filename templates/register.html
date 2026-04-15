@@ -1,0 +1,45 @@
+{% extends 'layout.html' %}
+
+{% block title %}Register{% endblock %}
+
+{% block main %}
+    <form id="login-form" method="POST" enctype="application/x-www-form-urlencoded">
+        <legend>Create New Account</legend>
+
+        <div class="form-field-group">
+            <div class="form-field">
+                <input type="text" id="id_first_name" placeholder="First Name" name="first_name">
+            </div>
+
+            <div class="form-field">
+                <input type="text" id="id_last_name" placeholder="Last Name" name="last_name">
+            </div>
+        </div>
+
+        <div class="form-field">
+            <select id="id_register_as" name="register_as">
+                <option id="id_option_1" value="1" selected>Register as Patient</option>
+                <option id="id_option_2" value="2">Register as Doctor</option>
+                <option id="id_option_3" value="3">Register as Hospital Staff</option>
+
+            </select>
+        </div>
+
+        <div class="form-field">
+            <input type="email" id="id_email" name="email" placeholder="Email">
+        </div>
+
+        <div class="form-field">
+            <input type="password" id="id_password" name="password" placeholder="Password">
+        </div>
+
+        <div class="form-buttons">
+            <button class="submit-button" type="submit">Create Account</button>
+        </div>
+
+        <div class="form-links">
+            <p>Already have an account? Click <a href="{{ url_for('login') }}">here</a> to Log In.</p>
+        </div>
+
+    </form>
+{% endblock %}

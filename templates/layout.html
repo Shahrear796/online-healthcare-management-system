@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Online Health Care Management - {% block title %}{% endblock %}</title>
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+        <link href="{{ url_for('static', filename='css/base_style.css') }}" rel="stylesheet" type="text/css">
+        {% block css %}
+        {% endblock %}
+    </head>
+    
+    <body>
+        <main>
+            <nav id="top-navigation">
+                <div id="nav-items-container">
+                    <div id="navbar-logo">
+                        <a href="{{ url_for('index') }}">
+                            <i class="fas fa-hand-holding-medical"></i>
+                            <span id="navbar-title">Online Healthcare Management System</span>
+                        </a>
+                    </div>
+
+                    <a href="#" class="button-red">Find Emergency Unit</a>
+                    
+                    <div id="nav-links">
+                        <a href="{{ url_for('login') }}" class="nav-link-item"><i class="fas fa-arrow-right-to-bracket"></i> Login</a>
+                        <a href="{{ url_for('register') }}" class="nav-link-item"><i class="fas fa-user-plus"></i> Register</a>
+                    </div>
+                </div>
+            </nav>
+
+            <div id="main-content">
+                {% block main %}
+                {% endblock %}
+            </div>
+        </main>
+    </body>
+
+    <footer>        
+        <div id="footer-summary">
+            <div id="footer-summary-brand">
+                <i class="fas fa-hand-holding-medical"></i>
+                <span id="footer-title">Online Healthcare Management System</span>
+            </div>
+            <p>The Online Healthcare Management System is dedicated to digitizing clinical workflows and improving patient care through technology.
+        </div>
+
+        <div class="footer-links">
+            <span>Quick Links</span>
+            <a href="#">About Us</a>
+            <a href="#">Our Doctors</a>
+            <a href="#">Hospital Network</a>
+            <a href="#">Pricing Plans</a>
+        </div>
+
+        <div class="footer-links">
+            <span>Support</span>
+            <a href="#">Help Center</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Contact Us</a>
+        </div>
+    </footer>
+
+    {% block script %}
+    {% endblock %}
+</html>

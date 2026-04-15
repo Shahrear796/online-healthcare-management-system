@@ -1,0 +1,130 @@
+{% extends 'layout.html' %}
+
+{% block title %}Homepage{% endblock %}
+
+{% block main %}
+    <section id="intro">
+        <div id="intro-left">
+            <div class="lightblue-pill">
+                NOW SERVING 50+ HOSPITALS NATIONWIDE
+            </div>
+
+            <div id="intro-heading">
+                <h1>Smart Care,<br> <span class="text-blue">Instant Access.</span></h1>
+                <p>The most intuitive healthcare management system connecting Patients, Doctors, and Hospital Staff in one unified digital ecosystem</p>
+            </div>
+
+            <div id="intro-buttons">
+                <a href="#" id="find-doctor-button">Find a Doctor <i class="fas fa-search"></i></a>
+                <a href="#" id="hospital-inquiry-button">Hospital Inquiry</a>
+            </div>
+        </div>
+
+        <div id="intro-right">
+            <div id="live-status">
+                <h2>Live Bed Status</h2>
+
+                <div class="card-list">
+                    <div id="emergency-unit-list-item">
+                        <div id="emergency-unit-list-item-icon">
+                            <i class="fas fa-ambulance"></i>
+                            <span class="text-bold">Emergency Unit</span>
+                        </div>
+                        <div id="emergency-beds-number-display">
+                            <span id="emergency-beds-number">08</span>
+                            <span id="beds-free">BEDS FREE</span>
+                        </div>
+                    </div>
+
+                    <div id="general-ward-list-item">
+                        <div id="general-ward-list-item-icon">
+                            <i class='fas fa-procedures'></i>
+                            <span class="text-bold">General Ward</span>
+                        </div>
+                        <div id="general-ward-number-display">
+                                <span id="general-ward-number">50</span>
+                                <span id="general-ward-beds-free">BEDS FREE</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="get-started">
+        <div id="get-started-heading">
+            <p id="integrated-platform" class="text-blue">INTEGRATED PLATFORM</p>
+            <h2>Built for the modern healthcare ecosystem.</h2>
+            <p class="text-gray">Online Healthcare Management System bridges the gap between clinical operations and patient experience through user-specific portals.</p>
+        </div>
+
+        <div id="get-started-cards-container">
+            <div class="get-started-card">
+                <i id="patient-card-icon" class="fas card-icon fa-user-injured"></i>
+
+                <h3>For Patients</h3>
+                <p>Book appointments in 4 simple steps. Search by specialty, pick your doctor, and manage your health records on the go.</p>
+                <a href="#">Get Started <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <div class="get-started-card">
+                <i id="doctor-card-icon" class="card-icon fas fa-user-doctor"></i>
+
+                <h3>For Doctors</h3>
+                <p>Book appointments in 4 simple steps. Search by specialty, pick your doctor, and manage your health records on the go.</p>
+                <a href="#">Get Started <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <div class="get-started-card">
+                <i id="hospital-card-icon" class="card-icon fas fa-hospital"></i>
+
+                <h3>For Hospital Staff</h3>
+                <p>Book appointments in 4 simple steps. Search by specialty, pick your doctor, and manage your health records on the go.</p>
+                <a href="#">Get Started <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div id="about-left">
+            <h2>Revolutionizing Hospital Infrastructure.</h2>
+            
+            <div class="about-card">
+                <div><i class="about-icon fas fa-bolt-lightning"></i> 
+                </div>
+                <div class="about-card-body">
+                    <h3>Fast Coordination</h3>
+                    <p>Instant synchronization between staff updates and patient visibility. No more manual bed counting.</p>
+                </div>
+            </div>
+            
+            <div class="about-card">
+                <div>
+                    <i class="about-icon fas fa-shield"></i>
+                </div>
+                <div class="about-card-body">
+                    <h3>Secure &amp; Private Data</h3>
+                    <p>Encryption for all medical records and patient data, ensuring full compliance with health regulations.</p>
+                </div>
+            </div>
+        </div>
+        <div id="about-right">
+            <div class="about-info-card">
+                <h3>100%</h3>
+
+                <p>Digital History</p>
+            </div>
+
+            <div class="about-info-card">
+                <h3>Easy Appointment Booking</h3>
+                <p>20,000+ satisfied users</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="final-section">
+        <h2>Join the future of healthcare management.</h2>
+        <a href="#">Register Your Account</a>
+        <p>Join 20,000+ patients already using Online Healthcare Management System</p>
+    </section>
+{% endblock %}

@@ -1,0 +1,26 @@
+{% extends 'layout.html' %}
+
+{% block title %}Login{% endblock %}
+
+{% block main %}
+    <form id="login-form" method="POST" enctype="application/x-www-form-urlencoded">
+        <legend>Login to Online Healthcare Management System</legend>
+
+        <div class="form-field">
+            <input type="email" id="id_email" placeholder="Email" name="email">
+        </div>
+
+        <div class="form-field">
+            <input type="password" id="id_password" placeholder="Password" name="password">
+        </div>
+
+        <div class="form-buttons">
+            <button class="submit-button" type="submit">Login</button>
+        </div>
+
+        <div class="form-links">
+            <p>Don't have an account? Click <a href="{{ url_for('register') }}">here</a> to create one.</p>
+        </div>
+
+    </form>
+{% endblock %}

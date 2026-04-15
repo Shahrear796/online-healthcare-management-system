@@ -1,0 +1,694 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+* {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body
+{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+#main-content
+{
+    padding: 30px;
+}
+
+#top-navigation
+{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: white;
+    max-width: 100%;
+    box-shadow: 0px 2px 5px 5px rgba(211, 211, 211, 0.338);
+    padding: 10px 15px;
+}
+
+#nav-items-container
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+#navbar-logo i {
+    color: #2563eb;
+    font-size: 1.8rem;
+}
+
+#navbar-title
+{
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: black;
+}
+
+#navbar-logo a {
+    text-decoration: none;
+}
+.button-red
+{
+    background-color: rgb(225, 0, 0);
+    color: white;
+    font-weight: bold;
+    padding: 8px 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    border: none;
+    cursor: default;
+}
+
+.button-red:hover
+{
+    background-color: rgb(255, 0, 0);
+}
+
+.button-red:active
+{
+    background-color: rgb(200, 0, 0);
+}
+
+.nav-links
+{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.nav-link-item
+{
+    color: #2563eb;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+.nav-link-item:visited
+{
+    color: #2563eb;
+}
+
+#intro
+{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 20px;
+}
+
+#intro-left, #intro-right
+{
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 25%;
+    margin-bottom: 50px;
+}
+
+#intro-left
+{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+
+.lightblue-pill
+{
+    font-size: 0.8rem;
+    display: inline-block;
+    background-color: rgba(192, 226, 237, 0.627);
+    color: blue;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: skyblue;
+    border-radius: 9999px;
+    width: fit-content;
+}
+
+#intro-heading h1
+{
+    font-size: 4rem;
+    font-weight: 900;
+}
+
+.text-blue
+{
+    color: #2563eb;
+}
+
+.text-gray
+{
+    color: gray;
+}
+
+#intro-heading p
+{
+    color: gray;
+    font-size: 1.5rem;
+}
+
+#intro-buttons
+{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+#live-status
+{
+    background-color: white;
+    border-radius: 25px;
+    padding: 50px;
+    box-shadow: 0px 0px 50px 2px gray;
+}
+
+#live-status h2
+{
+    font-weight: 700;
+    font-size: 2.3rem;
+    margin-bottom: 50px;
+}
+
+.text-bold
+{
+    font-weight: bold
+}
+
+.card-list
+{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+#emergency-unit-list-item
+{
+    background-color: rgb(234, 232, 232);
+    border-radius: 20px;
+    padding: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#emergency-unit-list-item-icon i
+{
+    display: inline-block;
+    background-color: rgb(249, 183, 183);
+    color: red;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 5px;
+}
+
+#emergency-unit-list-item-icon span
+{
+    display: inline-block;
+}
+
+#emergency-beds-number-display
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#emergency-beds-number
+{
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+#beds-free
+{
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: rgb(25, 180, 25);
+    text-align: center;
+}
+
+#general-ward-list-item
+{
+    background-color: #2563eb;
+    color: white;
+    border-radius: 20px;
+    padding: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;   
+    box-shadow: 0px 2px 20px 2px #2563eb;
+}
+
+#general-ward-list-item-icon i
+{
+    display: inline-block;
+    background-color: #4d7de6;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 5px;
+}
+
+#general-ward-list-item-icon span
+{
+    display: inline-block;
+}
+
+#general-ward-number-display
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#general-ward-number
+{
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+#general-ward-beds-free
+{
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+#find-doctor-button
+{
+    background-color: rgb(15, 23, 42);
+    font-weight: bold;
+    color: white;
+    padding: 20px 25px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+#find-doctor-button:visited
+{
+    color: white;
+}
+
+#find-doctor-button i
+{
+    margin-left: 5px;
+    color: lightgrey;
+}
+
+#hospital-inquiry-button
+{
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    padding: 20px 25px;
+    border-style: solid;
+    border-color: lightgrey;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+#hospital-inquiry-button:visited
+{
+    color: black;
+}
+
+#get-started
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#integrated-platform
+{
+    font-weight: bold;
+}
+
+#get-started-heading
+{
+    width: 50%;
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+#get-started-heading h2
+{
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+#get-started-cards-container
+{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin-bottom: 30px;
+}
+
+.get-started-card
+{
+    flex-shrink: 1;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    min-width: 300px;
+    width: 300px;
+    max-width: 300px;
+    height: 300px;
+    text-align: left;
+    padding: 30px;
+    border-radius: 25px;
+    background-color: white;
+    box-shadow: 1px 2px 5px gray;
+    margin-bottom: 30px;
+}
+
+.card-icon
+{
+    font-size: 2rem;
+    border-radius: 10px;
+    width: fit-content;
+    padding: 15px;
+}
+
+#patient-card-icon
+{
+    color: #2563eb;
+    background-color: #eff6ff;
+}
+
+#doctor-card-icon
+{
+    color: black;
+    background-color: #f8fafc;
+}
+
+#hospital-card-icon
+{
+    color: #16a34a;
+    background-color: #f0fdf4;
+}
+
+.get-started-card a
+{
+    color: white;
+    background-color: #2563eb;
+    padding: 16px 20px;
+    border-radius: 10px;
+    width: fit-content;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.get-started-card a:visited
+{
+    color: white;
+}
+
+#about
+{
+    margin: 20px;
+    margin-bottom: 50px;
+    padding: 50px;
+    border-radius: 25px;
+
+    background-color: #0f172a;
+    color: white;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+#about-left
+{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+
+#about-left h2
+{
+    font-size: 3rem;
+    font-weight: 800;
+}
+
+#about-left, #about-right
+{
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 25%;
+}
+
+.about-card
+{
+    display: flex;
+    flex-direction: row;
+}
+
+.about-card-body p
+{
+    color: lightgrey;
+    font-size: 0.8rem;
+}
+
+.about-icon
+{
+    color: #2563eb;
+    background-color: #ffffff1a;
+    border-radius: 8px;
+    padding: 12px 15px;
+    margin-right: 10px;
+}
+
+#about-right
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    gap: 20px;
+}
+
+.about-info-card
+{
+    background-color: #ffffff1a;
+    border-color: rgba(210, 210, 210, 0.519);
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 25px;
+    padding: 30px;
+    text-align: center;
+    vertical-align: middle;
+    width: 200px;
+    height: 150px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-info-card h3
+{
+    color: #4e82f3;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+#final-section
+{
+    width: 50%;
+    margin: auto;
+    text-align: center;
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+#final-section h2
+{
+    font-size: 4rem;
+    font-weight: 900;
+}
+
+#final-section a
+{
+    background-color: #2563eb;
+    box-shadow: 0px 0px 15px #2563eb;
+    color: white;
+    font-weight: bold;
+    font-size: 2rem;
+    padding: 15px;
+    text-decoration: none;
+    border-radius: 20px;
+    width: 100%;
+}
+
+#final-section p
+{
+    color: gray;
+    font-weight: 800;
+}
+
+footer
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    padding: 50px;
+    background-color: rgb(244, 243, 243);
+    gap: 50px;
+}
+
+.footer-links
+{
+    flex-basis: 25%;
+}
+
+#footer-summary
+{
+    display: flex;
+    flex-direction: column;
+    font-size: 2rem;
+    gap: 20px;
+    flex-basis: 50%;
+}
+
+#footer-summary-brand i
+{
+    color: #2563eb;
+}
+
+#footer-summary p
+{
+    font-size: 0.9rem;
+    color: rgb(111, 110, 110);
+}
+
+#footer-title
+{
+    font-weight: 800;
+}
+
+.footer-links
+{
+    display: flex;
+    flex-direction: column;
+    font-weight: bolder;
+}
+
+.footer-links span
+{
+    color: darkgray;
+    margin-bottom: 30px;
+}
+
+.footer-links a
+{
+    color: darkslategray;
+    text-decoration: none;
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+
+#login-form
+{
+    background-color: white;
+    border-radius: 25px;
+    padding: 40px;
+    width: fit-content;
+    margin: auto;
+    margin-top: 80px;
+    margin-bottom: 80px;
+    box-shadow: 1px 1px 10px 1px lightgrey;
+    text-align: center;
+}
+
+#login-form legend
+{
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+}
+
+.form-field 
+{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.form-field input, select
+{
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin-bottom: 30px;
+    border-style: solid;
+    border-color: lightgrey;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 1px 1px 2px lightgrey;
+    padding: 15px;
+    outline: none;
+}
+
+.form-field input:focus, .form-field select:focus
+{
+    border-color: #2563eb;
+    box-shadow: 1px 1px 2px #2564ebc4;
+}
+
+.form-buttons .submit-button
+{
+    background-color: transparent;
+    padding: 10px 12px;
+    font-size: 1.2rem;
+    color: #2563eb;
+    border-color: #2563eb;
+    border-style: solid;
+    font-weight: bold;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.form-buttons .submit-button:hover
+{
+    color: white;
+    background-color: #2563eb;
+}
+
+.form-field-group
+{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.form-links a
+{
+    color: #2563eb;
+}
+
+.form-links a:visited
+{
+    color: #2563eb;
+}

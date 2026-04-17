@@ -1,9 +1,6 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Patient Portal - OHMS</title>
+{% extends 'layout.html' %}
+
+{% block css %}
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <style>
@@ -14,31 +11,10 @@
         .calendar-day.selected { @apply bg-blue-600 text-white border-blue-600; }
         .time-slot.selected { @apply bg-blue-600 text-white border-blue-600 shadow-md; }
     </style>
-</head>
-<body class="min-h-screen pb-12">
+{% endblock %}
 
-    <!-- Top Navigation -->
-    <nav class="bg-white border-b sticky top-0 z-50">
-        <div class="max-w-6xl mx-auto px-4 h-16 flex justify-between items-center">
-            <div class="flex items-center gap-2">
-                <i class="fas fa-hand-holding-medical text-blue-600 text-2xl"></i>
-                <span class="font-bold text-xl text-gray-800 tracking-tight">OHMS <span class="text-blue-600">Patient</span></span>
-            </div>
-            <div class="flex items-center gap-4">
-                <div class="text-right hidden sm:block">
-                    <p class="text-sm font-bold text-gray-900">Shahrear Rahman</p>
-                    <p class="text-xs text-gray-500">ID: #P-122</p>
-                </div>
-                <div class="w-10 h-10 rounded-full bg-blue-100 border border-blue-200 flex items-center justify-center text-blue-600 font-bold">
-                    SR
-                </div>
-            </div>
-        </div>
-    </nav>
-
-    <main class="max-w-6xl mx-auto px-4 mt-8">
-        
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+{% block main %}
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
             
             <!-- Left Column: Pending Appointments -->
             <div class="lg:col-span-7">
@@ -248,9 +224,10 @@
             </div>
 
         </div>
-    </main>
+{% endblock %}
 
-    <script>
+{% block script %}
+        <script>
         function nextStep(step) {
             // Hide all steps
             document.querySelectorAll('.step-content').forEach(el => el.classList.add('step-inactive'));
@@ -285,5 +262,4 @@
             });
         });
     </script>
-</body>
-</html>
+{% endblock %}

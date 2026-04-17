@@ -41,6 +41,17 @@ def register():
 def doctor_dashboard():
     return render_template('doctor_dashboard.html')
 
+@app.route('/patient-portal')
+def patient_portal():
+    return render_template('patient_portal.html')
+
+@app.route('/hospital-staff-portal')
+def hospital_staff_portal():
+    return render_template('hospital_staff_portal.html')
+
+@app.route('/admin-portal')
+def admin_portal():
+    return render_template('admin_portal.html')
 
 @app.route('/test-db')
 def test_db():

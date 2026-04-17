@@ -1,0 +1,87 @@
+{% extends 'layout.html' %}
+
+{% block css %}
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .nav-active { @apply border-b-2 border-blue-600 text-blue-600; }
+        .page-section { display: none; }
+        .page-section.active { display: block; }
+    </style>
+{% endblock %}
+
+{% block main %}
+    <div class="max-w-7xl mx-auto py-10 px-4 sm:px-6 lg:px-8">
+        
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="page-section active">
+            <header class="mb-8">
+                <h1 class="text-3xl font-bold text-gray-900">System Overview</h1>
+                <p class="mt-2 text-gray-600">Welcome to the Online Healthcare Management System administration dashboard.</p>
+            </header>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-gray-500 text-sm font-medium uppercase">Total Doctors</h3>
+                        <i class="fas fa-user-md text-blue-500 text-xl"></i>
+                    </div>
+                    <p class="text-3xl font-bold text-gray-900 mt-2">24</p>
+                    <p class="text-green-500 text-xs mt-2"><i class="fas fa-arrow-up"></i> 12% increase</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-gray-500 text-sm font-medium uppercase">Active Patients</h3>
+                        <i class="fas fa-users text-purple-500 text-xl"></i>
+                    </div>
+                    <p class="text-3xl font-bold text-gray-900 mt-2">1,204</p>
+                    <p class="text-green-500 text-xs mt-2"><i class="fas fa-arrow-up"></i> 5% from last week</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-gray-500 text-sm font-medium uppercase">Today's Visits</h3>
+                        <i class="fas fa-calendar-check text-orange-500 text-xl"></i>
+                    </div>
+                    <p class="text-3xl font-bold text-gray-900 mt-2">48</p>
+                    <p class="text-red-500 text-xs mt-2"><i class="fas fa-arrow-down"></i> 2% decrease</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-gray-500 text-sm font-medium uppercase">Pending Records</h3>
+                        <i class="fas fa-file-medical text-teal-500 text-xl"></i>
+                    </div>
+                    <p class="text-3xl font-bold text-gray-900 mt-2">15</p>
+                    <p class="text-gray-400 text-xs mt-2">Action required</p>
+                </div>
+            </div>
+
+            <div class="mt-10 bg-white shadow-sm border border-gray-100 rounded-xl overflow-hidden">
+                <div class="px-6 py-4 border-b border-gray-100 bg-gray-50 flex justify-between items-center">
+                    <h2 class="font-bold text-gray-800">Recent Activity</h2>
+                    <button class="text-blue-600 text-sm font-medium hover:underline">View All</button>
+                </div>
+                <div class="p-6">
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-4 text-sm text-gray-600">
+                            <span class="w-2 h-2 rounded-full bg-blue-500"></span>
+                            <span>Dr. Rahman updated Patient ID #1024 medical record.</span>
+                            <span class="ml-auto text-gray-400">2 mins ago</span>
+                        </li>
+                        <li class="flex items-center gap-4 text-sm text-gray-600">
+                            <span class="w-2 h-2 rounded-full bg-green-500"></span>
+                            <span>New appointment booked by Shahrear Rahman.</span>
+                            <span class="ml-auto text-gray-400">15 mins ago</span>
+                        </li>
+                        <li class="flex items-center gap-4 text-sm text-gray-600">
+                            <span class="w-2 h-2 rounded-full bg-orange-500"></span>
+                            <span>Payment of 1200 BDT confirmed for Invoice #8831.</span>
+                            <span class="ml-auto text-gray-400">1 hour ago</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+{% endblock %}

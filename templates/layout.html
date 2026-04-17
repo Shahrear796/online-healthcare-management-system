@@ -27,6 +27,10 @@
                     <a href="#" class="button-red">Find Emergency Unit</a>
                     
                     <div id="nav-links">
+                        <a href="{{ url_for('admin_portal')}}" class="nav-link-item">Admin Portal</a>
+                        <a href="{{ url_for('doctor_dashboard')}}" class="nav-link-item">Doctor Dashboard</a>
+                        <a href="{{ url_for('patient_portal')}}" class="nav-link-item">Patient Portal</a>
+                        <a href="{{ url_for('hospital_staff_portal')}}" class="nav-link-item">Hospital Staff Portal</a>
                         <a href="{{ url_for('login') }}" class="nav-link-item"><i class="fas fa-arrow-right-to-bracket"></i> Login</a>
                         <a href="{{ url_for('register') }}" class="nav-link-item"><i class="fas fa-user-plus"></i> Register</a>
                     </div>
